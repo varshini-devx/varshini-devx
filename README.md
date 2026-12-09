@@ -5,11 +5,15 @@
 I'm a beginner developer passionate about learning programming, building projects, and growing my skills in software development.
 
 ### 🌱 Currently Learning
-- HTML & CSS
-- JavaScript
-- Java
-- Python
-- Git & GitHub
+### 🌱 Currently Learning & Practicing
+
+![HTML5](https://img.shields.io/badge/HTML5-Learning-orange?logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-Learning-blue?logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-Learning-yellow?logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-Learning-red?logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Learning-blue?logo=python&logoColor=white)
+![Git](https://img.shields.io/badge/Git-Practicing-orange?logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-Practicing-black?logo=github&logoColor=white)
 
 ### 💻 Projects
 - **Personal Portfolio Website** – My personal portfolio showcasing my learning journey.
