@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Varshini! 👋
 
-<!--
-**varshini-devx/varshini-devx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Integrated M.Tech Software Engineering Student
 
-Here are some ideas to get you started:
+I'm a beginner developer passionate about learning programming, building projects, and growing my skills in software development.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌱 Currently Learning
+- HTML & CSS
+- JavaScript
+- Java
+- Python
+- Git & GitHub
+
+### 💻 Projects
+- **Personal Portfolio Website** – My personal portfolio showcasing my learning journey.
+- **AI Study Assistant** – A planned project concept.
+
+### 🎯 My Goals
+- Improve my programming skills.
+- Build practical projects.
+- Prepare for software development internships.
+- Become a confident developer.
+
+### 📫 Connect With Me
+- **GitHub:** [@varshini-devx](https://github.com/varshini-devx)
+- **Portfolio:** [Visit my website](https://varshini-devx.github.io/developer-portfolio/)
+
+✨ *Learning, building, and improving every day.*
