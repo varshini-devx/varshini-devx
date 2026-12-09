@@ -30,3 +30,15 @@ I'm a beginner developer passionate about learning programming, building project
 - **Portfolio:** [Visit my website](https://varshini-devx.github.io/developer-portfolio/)
 
 ✨ *Learning, building, and improving every day.*
+
+---
+
+### 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=varshini-devx&show_icons=true&theme=dracula)
+
+### 💻 Most Used Languages
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=varshini-devx&layout=compact&theme=dracula)
+
+---
