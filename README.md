@@ -42,3 +42,15 @@ I'm a beginner developer passionate about learning programming, building project
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=varshini-devx&layout=compact&theme=dracula)
 
 ---
+
+---
+
+### 🔥 My GitHub Contribution Streak
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=varshini-devx&theme=dracula)](https://git.io/streak-stats)
+
+---
+
+### ✨ A Little About My Journey
+
+I'm continuously learning, experimenting with code, and building projects one step at a time. Every commit is progress! 🚀
